@@ -9,6 +9,6 @@ I study cloud gaming and XR (VR/AR/MR) using **P4**, **Python**, and **WebRTC** 
 [**ARCG-DP**](https://github.com/dcomp-leris/ARCG-DP-Deployment) · Classify AR and gaming traffic in P4
 
 <!-- activity -->
-![Public activity by type, commit share by project and leading language by repository code size](activity.svg)
+<img width="49%" alt="Languages by repositories" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alirezashirmarz&amp;theme=github_dark"> <img width="49%" alt="Languages by commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alirezashirmarz&amp;theme=github_dark">
 
 **Recent work**　 [CGSynth](https://github.com/dcomp-leris/CGSynth) · [3D course](https://github.com/alirezashirmarz/Courrse_3D) · [Congestion control testbed](https://github.com/dcomp-leris/CGReplaypp_CCP) · [CGReplay++](https://github.com/dcomp-leris/CGReplaypp)
