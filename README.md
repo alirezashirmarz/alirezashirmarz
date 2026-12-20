@@ -2,7 +2,7 @@
 
 **Postdoctoral researcher · [LERIS](https://github.com/dcomp-leris), UFSCar**　 ·　 [Website](https://alirezashirmarz.com)
 
-I study cloud gaming and XR using **P4**, **Python**, and **WebRTC** to measure how networks affect video quality.
+I study cloud gaming and XR (VR/AR/MR) using **P4**, **Python**, and **WebRTC** to measure how networks affect Game and XR quality.
 
 [**CGReplay++**](https://github.com/dcomp-leris/CGReplaypp) · Replay gaming sessions across transports  
 [**NiCoLE**](https://github.com/dcomp-leris/NiCoLE) · Assist WebRTC congestion control in the network  
