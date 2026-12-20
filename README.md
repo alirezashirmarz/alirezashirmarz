@@ -2,11 +2,13 @@
 
 **Postdoctoral researcher · [LERIS](https://github.com/dcomp-leris), UFSCar**　 ·　 [Website](https://alirezashirmarz.com)
 
-I build tools to study how networks affect cloud gaming and XR, from programmable switches to video quality.
+I study cloud gaming and XR using **P4**, **Python**, and **WebRTC** to measure how networks affect video quality.
 
 [**CGReplay++**](https://github.com/dcomp-leris/CGReplaypp) · Replay gaming sessions across transports  
 [**NiCoLE**](https://github.com/dcomp-leris/NiCoLE) · Assist WebRTC congestion control in the network  
 [**ARCG-DP**](https://github.com/dcomp-leris/ARCG-DP-Deployment) · Classify AR and gaming traffic in P4
 
 <!-- activity -->
-**[Personal projects](https://github.com/alirezashirmarz?tab=repositories)　 /　 [LERIS projects](https://github.com/dcomp-leris)**
+![Nov 1 to Dec 19, 2026. My commits by project: CGSynth 7, Courrse_3D 6, CGReplaypp_CCP 3, CGReplaypp 1. Python and Shell appear in three repositories each. HTML, JavaScript and TeX appear in one each.](activity.svg)
+
+**Recent work**　 [CGSynth](https://github.com/dcomp-leris/CGSynth) · [3D course](https://github.com/alirezashirmarz/Courrse_3D) · [Congestion control testbed](https://github.com/dcomp-leris/CGReplaypp_CCP) · [CGReplay++](https://github.com/dcomp-leris/CGReplaypp)
